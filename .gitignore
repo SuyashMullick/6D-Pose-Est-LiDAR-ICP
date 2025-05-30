@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+
+# C++ Build
+build/
+cpp/build/
+
+# Open3D Dependencies
+open3d-devel.tar.xz
+open3d_install/
+
+# Data (Downloaded & Generated)
+data/color/
+data/depth/
+data/generated/
+data/exported/
+data/screenshots/
+data/*.ply
+data/*.log
+data/*.match
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+
+.cache
